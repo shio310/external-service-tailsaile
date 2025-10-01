@@ -1,0 +1,3 @@
+[submodule "services/adguardhome"]
+	path = services/adguardhome
+	url = git@github.com:shio310/service-adguardhome.git
